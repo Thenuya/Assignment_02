@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Amber bud vase">
+  <defs>
+    <radialGradient id="amber-body" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#f7c89a"/>
+      <stop offset="45%" stop-color="#dfa26d"/>
+      <stop offset="85%" stop-color="#bd7c4b"/>
+      <stop offset="100%" stop-color="#9e6238"/>
+    </radialGradient>
+    <linearGradient id="amber-neck" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bd7c4b"/>
+      <stop offset="35%" stop-color="#f3c192"/>
+      <stop offset="70%" stop-color="#d89762"/>
+      <stop offset="100%" stop-color="#9b5f35"/>
+    </linearGradient>
+    <linearGradient id="leaf-g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#96aa64"/>
+      <stop offset="100%" stop-color="#536b38"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="292" rx="108" ry="18" fill="url(#shadow)"/>
+  <g stroke="#5e743f" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M300 130 Q306 86 330 42"/>
+    <path d="M303 108 Q284 74 268 48"/>
+  </g>
+  <g fill="url(#leaf-g)">
+    <ellipse cx="332" cy="48" rx="11" ry="25" transform="rotate(24 332 48)"/>
+    <ellipse cx="310" cy="74" rx="9" ry="20" transform="rotate(-38 310 74)"/>
+    <ellipse cx="268" cy="54" rx="9" ry="22" transform="rotate(-28 268 54)"/>
+  </g>
+  <ellipse cx="300" cy="212" rx="68" ry="76" fill="url(#amber-body)"/>
+  <path d="M276 112 L324 112 L320 148 Q300 156 280 148 Z" fill="url(#amber-neck)"/>
+  <ellipse cx="300" cy="112" rx="24" ry="6" fill="#e6b07f"/>
+  <ellipse cx="300" cy="112" rx="17" ry="4" fill="#8b5530"/>
+  <ellipse cx="272" cy="186" rx="16" ry="38" fill="#fff4e6" opacity="0.24" transform="rotate(-14 272 186)"/>
+</svg>

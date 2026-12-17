@@ -1,62 +1,129 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Shop | Citra &amp; Co.</title>
-  <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <div class="site-wrapper shop-page">
-    <header class="header">
-      <a href="index.html#home" class="brand"><div class="brand-badge">C&amp;</div><div class="brand-name"><strong>CITRA</strong><span>&amp; CO.</span></div></a>
-      <nav aria-label="Main navigation"><ul class="nav-links">
-        <li><a href="index.html#home">HOME</a></li><li><a href="shop.html" aria-current="page">SHOP</a></li>
-        <li><a href="index.html#collections">COLLECTIONS</a></li><li><a href="index.html#journal">JOURNAL</a></li>
-        <li><a href="index.html#about">ABOUT</a></li><li><a href="studio.html">STUDIO</a></li><li><a href="index.html#contact">CONTACT</a></li>
+<body class="bg-white font-['Outfit',sans-serif] text-[#252729] antialiased p-0">
+  <div class="w-full max-w-none m-0 bg-white shadow-none overflow-x-clip [&>:is(header,section,footer)+:is(header,section,footer)]:mt-[10px]">
+    <header class="sticky top-0 z-50 flex items-center justify-between px-[48px] py-[22px] border-b border-[#E4E6E9] bg-white max-[920px]:flex-wrap max-[920px]:gap-[16px] max-[920px]:px-[24px] max-[920px]:py-[20px]">
+      <a href="index.html#home" class="flex items-center gap-[12px] no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4"><div class="bg-[#F28B2D] text-white text-[16px] font-semibold w-[44px] h-[28px] flex items-center justify-center rounded-[2px] tracking-[0.04em]">C&amp;</div><div class="flex flex-col leading-[1.15]"><strong class="text-[12px] font-bold tracking-[0.16em] text-[#252729]">CITRA</strong><span class="text-[10.5px] tracking-[0.14em] text-[#7C8087]">&amp; CO.</span></div></a>
+      <nav aria-label="Main navigation" class="max-[920px]:order-3 max-[920px]:w-full"><ul class="flex items-center gap-[28px] list-none max-[920px]:w-full max-[920px]:justify-between max-[920px]:gap-[10px] max-[920px]:flex-wrap">
+        <li><a href="index.html#home" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">HOME</a></li>
+        <li><a href="index.html#collections" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">COLLECTIONS</a></li>
+        <li><a href="index.html#about" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">ABOUT</a></li>
+        <li><a href="shop.html" aria-current="page" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#F28B2D] underline decoration-[#F28B2D] underline-offset-[5px] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">SHOP</a></li>
+        <li><a href="index.html#journal" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">JOURNAL</a></li>
+        <li><a href="studio.html" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">STUDIO</a></li>
+        <li><a href="index.html#contact" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">CONTACT</a></li>
       </ul></nav>
-      <div class="header-actions"><a href="studio.html#booking" class="sign-in-link">BOOK A VISIT</a><a href="#" class="bag-btn"><span class="bag-dot"></span>BAG (0)</a></div>
+      <div class="flex items-center gap-[20px]"><a href="#sign-in" class="sign-in-link text-[11px] font-semibold tracking-[0.12em] text-[#7C8087] no-underline uppercase cursor-pointer">SIGN IN</a><a href="#" class="bag-btn inline-flex items-center gap-[8px] border border-[#E4E6E9] px-[14px] py-[7px] rounded-[3px] text-[11px] font-semibold tracking-[0.12em] text-[#252729] no-underline"><span class="bag-dot w-[7px] h-[7px] bg-[#F28B2D] rounded-full"></span>BAG (0)</a></div>
     </header>
 
     <main>
-      <section class="shop-hero">
-        <div class="shop-hero-copy">
-          <p class="shop-kicker">CITRA &amp; CO. / SHOP</p>
-          <h1>THE SHOP<br><span>MADE BY HAND</span></h1>
-          <p>Vases, tableware, candles and botanicals. Every piece is made in small batches in our handmade studio.</p>
-          <a class="btn-orange shop-free-shipping" href="#product-grid">FREE SHIPPING OVER $80</a>
+      <div data-auth-gate-banner class="flex items-center justify-between flex-wrap gap-[12px] px-[48px] py-[12px] bg-[#FFF8F2] border-b border-[#f4d8bf] max-[760px]:px-[24px]">
+        <p class="text-[12.5px] font-medium text-[#8c4c22]">Sign in required — Please sign in to add items to your bag, view details, save wishlist items, or filter the catalog.</p>
+        <button type="button" data-auth-open class="inline-flex items-center justify-center bg-[#F28B2D] text-white text-[10.5px] font-bold tracking-[0.12em] uppercase px-[18px] py-[8px] rounded-[3px] border-0 cursor-pointer hover:bg-[#D96B18]">SIGN IN NOW</button>
+      </div>
+      <section class="min-h-[260px] grid grid-cols-[58%_42%] items-center px-[48px] py-[40px] bg-white max-[760px]:grid-cols-[1fr_38%] max-[760px]:p-[24px] max-[480px]:grid-cols-1">
+        <div class="max-w-[480px]">
+          <p class="text-[#9a9a9a] text-[10.5px] font-bold tracking-[0.14em] uppercase">CITRA &amp; CO. / SHOP</p>
+          <h1 class="mt-[10px] mb-[12px] text-[#252729] text-[clamp(28px,3vw,40px)] font-medium leading-[1.1] tracking-[0.04em]">THE SHOP<br><span class="text-[#F28B2D]">MADE BY HAND</span></h1>
+          <p class="max-w-[430px] mb-[18px] text-[#7C8087] text-[13.5px] leading-[1.6]">Vases, tableware, candles and botanicals. Every piece is made in small batches in our handmade studio.</p>
+          <a class="inline-flex items-center justify-center bg-[#ffead8] text-[#8c4c22] text-[11px] font-bold tracking-[0.12em] uppercase px-[22px] py-[12px] rounded-[3px] no-underline border-0 cursor-pointer transition-colors duration-200 hover:bg-[#f9dcc2]" href="#product-grid">FREE SHIPPING OVER $80</a>
         </div>
-        <div class="shop-hero-art"><img src="image/hero-still-life.png" alt="Handmade vases with citrus and dried stems"></div>
+        <div class="h-[240px] flex items-center justify-end overflow-hidden max-[480px]:h-[150px] max-[480px]:justify-center"><img class="w-full max-h-[240px] object-contain object-right [filter:brightness(1.06)_saturate(1.16)_contrast(1.03)] max-[480px]:max-h-[150px] max-[480px]:object-center" src="image/hero-still-life.png" alt="Handmade vases with citrus and dried stems"></div>
       </section>
 
-      <section class="shop-controls" aria-label="Product filters">
-        <div class="shop-filter-buttons" role="group" aria-label="Filter products by category"><button class="is-active" type="button" data-category="all" aria-pressed="true">ALL 12</button><button type="button" data-category="vases" aria-pressed="false">VASES 3</button><button type="button" data-category="tableware" aria-pressed="false">TABLEWARE 3</button><button type="button" data-category="candles" aria-pressed="false">CANDLES 2</button><button type="button" data-category="botanicals" aria-pressed="false">BOTANICALS 3</button><button type="button" data-category="sets" aria-pressed="false">SETS 1</button></div>
-        <div class="shop-search-sort"><input type="search" placeholder="Search vases, candles..." aria-label="Search products"><select aria-label="Sort products"><option>Featured</option><option>Price: low to high</option><option>Price: high to low</option></select></div>
+      <section class="flex items-center justify-between flex-wrap gap-[14px] px-[48px] py-[16px] border-t border-b border-[#E4E6E9] bg-white max-[760px]:items-stretch max-[760px]:flex-col max-[760px]:px-[24px] max-[760px]:py-[14px]" aria-label="Product filters">
+        <div class="shop-filter-buttons flex items-center flex-wrap gap-[6px]" role="group" aria-label="Filter products by category"><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="all" aria-pressed="true">ALL 12</button><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="vases" aria-pressed="false">VASES 3</button><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="tableware" aria-pressed="false">TABLEWARE 3</button><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="candles" aria-pressed="false">CANDLES 2</button><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="botanicals" aria-pressed="false">BOTANICALS 3</button><button class="px-[12px] py-[7px] border border-[#e6e6e6] rounded-[3px] bg-white text-[#6f7378] font-semibold text-[11px] tracking-[0.08em] cursor-pointer transition-colors duration-150 hover:border-[#F28B2D] aria-[pressed=true]:border-[#F28B2D] aria-[pressed=true]:bg-[#F28B2D] aria-[pressed=true]:text-white" type="button" data-category="sets" aria-pressed="false">SETS 1</button></div>
+        <div class="flex items-center flex-wrap gap-[10px] max-[760px]:w-full"><input id="shop-search" type="search" placeholder="Search vases, candles..." aria-label="Search products" class="min-w-[190px] flex-1 px-[12px] py-[7px] border border-[#e4e6e9] rounded-[3px] bg-[#FAFAFB] text-[#252729] text-[12px] focus:bg-white focus:border-[#F28B2D] focus:outline-none"><label class="flex items-center gap-[8px] text-[10.5px] font-bold tracking-[0.12em] text-[#7C8087]">SORT<select id="shop-sort" aria-label="Sort products" class="min-w-[155px] px-[10px] py-[7px] border border-[#e4e6e9] rounded-[3px] bg-white text-[#252729] text-[12px] font-medium tracking-normal focus:border-[#F28B2D] focus:outline-none"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating-desc">Rating: high to low</option><option value="name-asc">Name: A to Z</option></select></label></div>
       </section>
-      <div class="shop-results"><label class="shop-price-range">MAX PRICE <input type="range" min="0" max="100" value="100" aria-label="Maximum price"><strong>$100</strong></label><label><input type="checkbox"> WISHLIST ONLY (0)</label><span>12 OF 12 PIECES</span></div>
+      <div class="shop-results flex justify-between items-center flex-wrap gap-[12px] px-[48px] py-[14px] text-[#7C8087] text-[11px] font-semibold tracking-[0.08em] max-[760px]:px-[24px]"><label class="flex items-center gap-[10px]">MAX PRICE <input id="shop-price-range" type="range" min="10" max="100" value="100" aria-label="Maximum price" class="w-[140px] h-[4px] accent-[#F28B2D] cursor-pointer"><strong id="shop-price-label" class="text-[#D96B18] text-[12px] min-w-[36px]">$100</strong></label><div class="flex items-center flex-wrap gap-[16px]"><label class="flex items-center gap-[6px] cursor-pointer"><input id="shop-wishlist-only" type="checkbox" class="accent-[#F28B2D]"> <span id="shop-wishlist-count">WISHLIST ONLY (0)</span></label><span id="shop-result-count" class="text-[#252729]">12 OF 12 PIECES</span><button type="button" id="shop-reset-btn" class="hidden text-[#D96B18] text-[10.5px] font-bold tracking-[0.1em] uppercase underline underline-offset-4 bg-transparent border-0 cursor-pointer p-0">RESET</button></div></div>
 
-      <section id="product-grid" class="shop-product-grid" aria-label="Shop products">
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/amber_bud_vase.png" alt="Amber bud vase"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>AMBER BUD VASE</h2><p class="product-description">Hand-glazed stoneware, 14cm. Perfect for a single stem or dried grass.</p><div class="product-card-bottom"><strong>$48</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/chalk_moon_vase.png" alt="Chalk moon vase with green leaves"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>CHALK MOON VASE</h2><p class="product-description">A round, chalky white vessel with a matte mineral glaze. Made for olive branches.</p><div class="product-card-bottom"><strong>$64</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/peach_column_vase.png" alt="Peach column vase"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>PEACH COLUMN VASE</h2><p class="product-description">Tall and slender in soft peach clay. Lovely in pairs on a shelf.</p><div class="product-card-bottom"><strong>$42</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><span class="product-tag">NEW</span><img src="image/citrus-fruit-bowl.png" alt="Bowl of bright oranges"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.8</span></div><h2>CITRUS FRUIT BOWL</h2><p class="product-description">A wide, deep bowl thrown for piles of seasonal fruit on the kitchen table.</p><div class="product-card-bottom"><strong>$56</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/morning_cup.png" alt="Cream handmade ceramic cup"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.7</span></div><h2>MORNING CUP</h2><p class="product-description">Holds a generous morning tea or coffee. Glazed inside, raw clay outside.</p><div class="product-card-bottom"><strong>$18</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/trinket_dish.png" alt="Small peach ceramic dish"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.5</span></div><h2>TRINKET DISH</h2><p class="product-description">A small shallow dish for rings, keys or a slice of something sweet.</p><div class="product-card-bottom"><strong>$14</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/golden_hour_candle.png" alt="Peach ceramic candle vessel"></div><div class="product-meta"><p class="product-category">CANDLES</p><span class="product-rating">★ 4.8</span></div><h2>GOLDEN HOUR CANDLE</h2><p class="product-description">Soy pillar candle with neroli, bergamot and warm amber.</p><div class="product-card-bottom"><strong>$24</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/orange_peel_tin.png" alt="Orange peel candle tin"></div><div class="product-meta"><p class="product-category">CANDLES</p><span class="product-rating">★ 4.4</span></div><h2>ORANGE PEEL TIN</h2><p class="product-description">A travel tin candle that smells like peeling a fresh orange.</p><div class="product-card-bottom"><strong>$16</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/dried_pampas_bundle.png" alt="Dried wheat stems in a peach vase"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.8</span></div><h2>DRIED PAMPAS BUNDLE</h2><p class="product-description">Fluffy, naturally dried pampas stems that last for years.</p><div class="product-card-bottom"><strong>$22</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/olive_stem_bunch.png" alt="Olive green branches in a round vase"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.7</span></div><h2>OLIVE STEM BUNCH</h2><p class="product-description">Preserved olive branches with silvery green leaves.</p><div class="product-card-bottom"><strong>$28</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/dried_citrus_garland.png" alt="Bright orange citrus slices"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.9</span></div><h2>DRIED CITRUS GARLAND</h2><p class="product-description">Slow-dried orange slices strung on cotton twine. Smells like the holidays.</p><div class="product-card-bottom"><strong>$19</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
-        <article class="shop-product-card"><div class="shop-product-art"><img src="image/morning_set.png" alt="Coordinated vase and citrus gift set"></div><div class="product-meta"><p class="product-category">SETS</p><span class="product-rating">★ 5.0</span></div><h2>MORNING SET</h2><p class="product-description">Two morning cups, a trinket dish and a candle — the full slow-morning ritual.</p><div class="product-card-bottom"><strong>$96</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+      <section id="product-grid" class="scroll-mt-[88px] grid grid-cols-3 gap-[18px] px-[48px] pb-[36px] max-[760px]:grid-cols-2 max-[760px]:px-[24px] max-[480px]:grid-cols-1 max-[480px]:gap-[14px] max-[480px]:px-[16px] max-[480px]:pb-[24px]" aria-label="Shop products">
+        <!-- Rendered dynamically from js/shop.js -->
       </section>
 
-      <section class="shop-promo"><div><p>MADE FOR SLOWER DAYS</p><h2>LITTLE FLAWS, LOWER PRICES</h2><p>Pieces with tiny imperfections get a second life — and a special price. Every one is still made with care.</p><a href="#product-grid" class="btn-white">SHOP SECONDS</a></div><img src="image/candy-orange.png" alt="A bright orange from the Citra collection"></section>
+      <section class="grid grid-cols-[60%_40%] min-h-[190px] mb-[20px] bg-[#eef1f2] max-[480px]:grid-cols-1"><div class="px-[48px] py-[34px] bg-[#ff9844] text-white max-[760px]:p-[24px]"><p class="mb-[6px] text-[10.5px] font-bold tracking-[0.14em]">MADE FOR SLOWER DAYS</p><h2 class="mb-[8px] text-[20px] font-semibold tracking-[0.06em]">LITTLE FLAWS, LOWER PRICES</h2><p class="max-w-[420px] mb-[16px] text-[13px] leading-[1.6]">Pieces with tiny imperfections get a second life — and a special price. Every one is still made with care.</p><a href="#product-grid" id="shop-seconds-btn" class="inline-flex items-center justify-center bg-white text-[#F28B2D] text-[11px] font-bold tracking-[0.1em] uppercase px-[18px] py-[11px] rounded-[3px] no-underline transition-opacity duration-200 hover:opacity-92">SHOP SECONDS</a></div><img class="w-full h-[210px] object-contain" src="image/candy-orange.png" alt="A bright orange from the Citra collection"></section>
     </main>
-    <footer class="footer"><div>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</div><ul class="footer-links"><li><a href="#">INSTAGRAM</a></li><li><a href="#">PINTEREST</a></li><li><a href="#">PRIVACY</a></li></ul></footer>
+
+    <!-- Quick-View Product Pop-up Modal -->
+    <section id="quick-view-modal" class="hidden fixed inset-0 z-[1000] items-center justify-center p-[20px] bg-[rgba(35,33,30,0.5)]" aria-label="Product quick view" aria-hidden="true">
+      <div class="absolute inset-0" data-qv-close></div>
+      <div class="relative z-[1] w-full max-w-[760px] bg-white rounded-[8px] overflow-hidden shadow-[0_24px_60px_rgba(25,25,25,0.22)] grid grid-cols-[1.05fr_1fr] max-[640px]:grid-cols-1 max-[640px]:max-h-[90vh] max-[640px]:overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+        <div class="bg-[#f1f3f5] flex items-center justify-center p-[28px] min-h-[320px] max-[640px]:min-h-[220px]">
+          <img id="qv-image" src="" alt="" class="w-full max-h-[270px] object-contain">
+        </div>
+        <div class="p-[28px] flex flex-col justify-between bg-white">
+          <div>
+            <div class="flex items-center justify-between gap-[12px] mb-[10px]">
+              <span id="qv-category" class="text-[10.5px] font-bold tracking-[0.14em] text-[#9a9a9a] uppercase">VASES</span>
+              <div class="flex items-center gap-[12px]">
+                <span id="qv-rating" class="text-[11.5px] font-semibold text-[#F28B2D]">★ 4.8</span>
+                <button type="button" data-qv-close aria-label="Close quick view" class="w-[30px] h-[30px] flex items-center justify-center border border-[#252729] rounded-[3px] bg-white text-[#252729] text-[18px] leading-none cursor-pointer hover:bg-[#F3F4F6]">&times;</button>
+              </div>
+            </div>
+            <h2 id="qv-title" class="text-[22px] font-semibold tracking-[0.04em] text-[#252729] uppercase mb-[4px]">CHALK MOON VASE</h2>
+            <p id="qv-price" class="text-[20px] font-semibold text-[#F28B2D] mb-[14px]">$64</p>
+            <p id="qv-description" class="text-[13px] leading-[1.6] text-[#7C8087] mb-[18px]">Product description</p>
+            <div class="grid grid-cols-2 gap-[10px] mb-[22px]">
+              <div class="bg-[#f6f7f8] rounded-[4px] p-[12px]">
+                <span class="block text-[9.5px] font-bold tracking-[0.13em] text-[#9a9a9a] uppercase mb-[4px]">SIZE</span>
+                <strong id="qv-size" class="text-[12.5px] font-semibold text-[#252729]">22cm × 22cm</strong>
+              </div>
+              <div class="bg-[#f6f7f8] rounded-[4px] p-[12px]">
+                <span class="block text-[9.5px] font-bold tracking-[0.13em] text-[#9a9a9a] uppercase mb-[4px]">MATERIAL</span>
+                <strong id="qv-material" class="text-[12.5px] font-semibold text-[#252729]">Stoneware</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-[10px]">
+            <div class="inline-flex items-center border border-[#E4E6E9] rounded-[3px] h-[42px]">
+              <button type="button" id="qv-dec" aria-label="Decrease quantity" class="w-[34px] h-full flex items-center justify-center text-[15px] font-semibold text-[#252729] bg-white cursor-pointer hover:bg-[#F3F4F6]">−</button>
+              <span id="qv-qty" class="px-[12px] text-[13px] font-semibold text-[#252729]">1</span>
+              <button type="button" id="qv-inc" aria-label="Increase quantity" class="w-[34px] h-full flex items-center justify-center text-[15px] font-semibold text-[#252729] bg-white cursor-pointer hover:bg-[#F3F4F6]">+</button>
+            </div>
+            <button type="button" id="qv-add" class="flex-1 h-[42px] inline-flex items-center justify-center bg-[#F28B2D] text-white text-[11px] font-bold tracking-[0.12em] uppercase px-[18px] rounded-[3px] border-0 cursor-pointer hover:bg-[#D96B18]">ADD — $64</button>
+            <button type="button" id="qv-wishlist" aria-pressed="false" aria-label="Save to wishlist" class="w-[42px] h-[42px] flex items-center justify-center border border-[#E4E6E9] rounded-[3px] bg-white text-[#F28B2D] text-[17px] cursor-pointer hover:border-[#F28B2D]">♡</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toggleable Shopping Bag Drawer -->
+    <aside id="bag-drawer" class="hidden fixed inset-0 z-[1000] justify-end bg-[rgba(35,33,30,0.42)]" aria-label="Shopping bag" aria-hidden="true">
+      <div class="absolute inset-0" data-bag-close></div>
+      <div class="relative z-[1] w-full max-w-[390px] h-full bg-white border-l border-[#E4E6E9] shadow-[-12px_0_40px_rgba(30,30,30,0.14)] flex flex-col" role="dialog" aria-modal="true" aria-labelledby="bag-drawer-title">
+        <div class="flex items-center justify-between px-[24px] py-[20px] border-b border-[#E4E6E9]">
+          <div>
+            <p class="text-[10px] font-bold tracking-[0.14em] text-[#F28B2D] uppercase">YOUR BAG</p>
+            <h2 id="bag-drawer-title" class="text-[18px] font-semibold tracking-[0.04em] text-[#252729] uppercase">CART ITEMS (<span data-bag-drawer-count>0</span>)</h2>
+          </div>
+          <button type="button" data-bag-close aria-label="Close bag" class="w-[32px] h-[32px] flex items-center justify-center rounded-[3px] border border-[#E4E6E9] bg-white text-[#7C8087] text-[20px] leading-none cursor-pointer hover:text-[#252729]">&times;</button>
+        </div>
+        <div class="px-[24px] py-[10px] bg-[#FFF8F2] border-b border-[#E4E6E9] text-[11px] font-semibold tracking-[0.04em] text-[#8c4c22]" data-bag-shipping-note>Add $80 more for free shipping.</div>
+        <div class="flex-1 overflow-y-auto px-[24px] py-[16px]" data-bag-items></div>
+        <div class="px-[24px] py-[20px] border-t border-[#E4E6E9] bg-[#FAFAFB]">
+          <div class="flex items-center justify-between mb-[14px]">
+            <span class="text-[11px] font-bold tracking-[0.12em] text-[#7C8087] uppercase">SUBTOTAL</span>
+            <strong class="text-[18px] font-semibold text-[#D96B18]" data-bag-subtotal>$0</strong>
+          </div>
+          <div class="flex gap-[8px]">
+            <button type="button" data-bag-clear class="px-[14px] py-[11px] border border-[#E4E6E9] rounded-[3px] bg-white text-[#7C8087] text-[11px] font-bold tracking-[0.1em] uppercase cursor-pointer hover:text-[#252729]">CLEAR</button>
+            <a href="#product-grid" data-bag-close class="flex-1 inline-flex items-center justify-center bg-[#F28B2D] text-white text-[11px] font-bold tracking-[0.12em] uppercase px-[20px] py-[11px] rounded-[3px] no-underline hover:bg-[#D96B18]">CONTINUE SHOPPING</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="px-[48px] py-[22px] border-t border-[#E4E6E9] bg-white flex items-center justify-between text-[10.5px] font-semibold tracking-[0.14em] text-[#A1A5AC] uppercase max-[920px]:px-[24px] max-[920px]:flex-col max-[920px]:gap-[12px] max-[920px]:text-center"><div>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</div><ul class="flex items-center gap-[24px] list-none flex-wrap justify-center"><li><a href="index.html" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">HOME</a></li><li><a href="studio.html" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">STUDIO</a></li><li><a href="#" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">INSTAGRAM</a></li><li><a href="#" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">PRIVACY</a></li><li><button type="button" data-scroll-top class="inline-flex items-center gap-[4px] px-[10px] py-[5px] rounded-[3px] border border-[#E4E6E9] bg-white text-[#7C8087] text-[10px] font-bold tracking-[0.12em] uppercase cursor-pointer transition-colors duration-200 hover:border-[#F28B2D] hover:text-[#F28B2D]">TOP ↑</button></li></ul></footer>
   </div>
-</body>
+  <script src="js/shared.js"></script>
   <script src="js/shop.js"></script>
+</body>
 </html>
-
-

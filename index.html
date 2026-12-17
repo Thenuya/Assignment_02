@@ -1,259 +1,259 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CITRA &amp; CO. — Sunlit Objects &amp; Elements</title>
-    <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/tailwindcss">
+      .site-wrapper:not(:has(:target)) .nav-links a[href="#home"],
+      .site-wrapper:has(#home:target) .nav-links a[href="#home"],
+      .site-wrapper:has(#collections:target) .nav-links a[href="#collections"],
+      .site-wrapper:has(#about:target) .nav-links a[href="#about"],
+      .site-wrapper:has(#shop:target) .nav-links a[href="shop.html"],
+      .site-wrapper:has(#journal:target, #journal-article:target) .nav-links a[href="#journal"],
+      .site-wrapper:has(#studio:target) .nav-links a[href="studio.html"],
+      .site-wrapper:has(#contact:target) .nav-links a[href="#contact"] {
+        @apply text-[#252729] underline decoration-[#F28B2D] underline-offset-[5px];
+      }
+    </style>
 </head>
-<body>
-    <div class="site-wrapper" id="home">
+<body class="bg-white font-['Outfit',sans-serif] text-[#252729] antialiased p-0">
+    <div class="site-wrapper scroll-mt-[88px] w-full max-w-none m-0 bg-white shadow-none overflow-x-clip [&>:is(header,section,footer)+:is(header,section,footer)]:mt-[10px]" id="home">
 
     <!-- ================= 1. HEADER ================= -->
-    <header class="header">
-      <a href="#home" class="brand">
-        <div class="brand-badge">C&amp;</div>
-        <div class="brand-name">
-          <strong>CITRA</strong>
-          <span>&amp; CO.</span>
+    <header class="sticky top-0 z-50 flex items-center justify-between px-[48px] py-[22px] border-b border-[#E4E6E9] bg-white max-[920px]:flex-wrap max-[920px]:gap-[16px] max-[920px]:px-[24px] max-[920px]:py-[20px]">
+      <a href="#home" class="flex items-center gap-[12px] no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">
+        <div class="bg-[#F28B2D] text-white text-[16px] font-semibold w-[44px] h-[28px] flex items-center justify-center rounded-[2px] tracking-[0.04em]">C&amp;</div>
+        <div class="flex flex-col leading-[1.15]">
+          <strong class="text-[12px] font-bold tracking-[0.16em] text-[#252729]">CITRA</strong>
+          <span class="text-[10.5px] tracking-[0.14em] text-[#7C8087]">&amp; CO.</span>
         </div>
       </a>
 
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#home">HOME</a></li>
-          <li><a href="shop.html">SHOP</a></li>
-          <li><a href="#collections">COLLECTIONS</a></li>
-          <li><a href="#journal">JOURNAL</a></li>
-          <li><a href="studio.html">STUDIO</a></li>
-          <li><a href="#about">ABOUT</a></li>
-          <li><a href="#contact">CONTACT</a></li>
+      <nav aria-label="Main navigation" class="max-[920px]:order-3 max-[920px]:w-full">
+        <ul class="nav-links flex items-center gap-[28px] list-none max-[920px]:w-full max-[920px]:justify-between max-[920px]:gap-[10px] max-[920px]:flex-wrap">
+          <li><a href="#home" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">HOME</a></li>
+          <li><a href="#collections" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">COLLECTIONS</a></li>
+          <li><a href="#about" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">ABOUT</a></li>
+          <li><a href="shop.html" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">SHOP</a></li>
+          <li><a href="#journal" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">JOURNAL</a></li>
+          <li><a href="studio.html" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">STUDIO</a></li>
+          <li><a href="#contact" class="no-underline text-[11px] font-semibold tracking-[0.13em] text-[#7C8087] uppercase transition-colors duration-200 hover:text-[#252729] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F28B2D] focus-visible:outline-offset-4">CONTACT</a></li>
         </ul>
       </nav>
 
-      <div class="header-actions">
-        <a href="#sign-in" class="sign-in-link">SIGN IN</a>
-        <a href="#" class="bag-btn">
-          <span class="bag-dot"></span>
-          BAG (2)
+      <div class="flex items-center gap-[20px]">
+        <a href="#sign-in" class="sign-in-link text-[11px] font-semibold tracking-[0.12em] text-[#7C8087] no-underline uppercase cursor-pointer">SIGN IN</a>
+        <a href="#" class="bag-btn inline-flex items-center gap-[8px] border border-[#E4E6E9] px-[14px] py-[7px] rounded-[3px] text-[11px] font-semibold tracking-[0.12em] text-[#252729] no-underline">
+          <span class="bag-dot w-[7px] h-[7px] bg-[#F28B2D] rounded-full"></span>
+          BAG (0)
         </a>
       </div>
     </header>
 
     <!-- ================= 2. HERO BANNER TITLE ================= -->
-    <section class="hero-title-band">
-      <h1>
+    <section class="px-[48px] pt-[40px] pb-[34px] bg-white border-b border-[#E4E6E9] max-[920px]:px-[24px]">
+      <h1 class="text-[clamp(28px,3vw,42px)] font-medium leading-[1.15] tracking-[0.03em] text-[#252729] uppercase">
         SUNLIT OBJECTS &amp; ELEMENTS
-        <span>FOR CALM HOMES</span>
+        <span class="block text-[#F28B2D]">FOR CALM HOMES</span>
       </h1>
     </section>
 
     <!-- ================= 3. HERO SPLIT SHOWCASE ================= -->
-    <section class="hero-split">
-      <div class="hero-left">
+    <section class="grid grid-cols-[44%_56%] bg-[linear-gradient(180deg,#eee6df_0%,#eee6df_58%,#f7f0eb_100%)] min-h-[420px] max-[920px]:grid-cols-1">
+      <div class="px-[48px] py-[44px] flex flex-col justify-between max-[920px]:px-[24px]">
         <div>
-          <p class="hero-desc">
+          <p class="text-[16px] leading-[1.7] text-[#4E5258] max-w-[440px]">
             Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.
           </p>
-          <p class="hero-season">NEW SEASON · AUTUMN EDIT 2026</p>
+          <p id="hero-greeting" class="text-[11.5px] font-bold tracking-[0.14em] text-[#F28B2D] mt-[14px] uppercase">NEW SEASON · AUTUMN EDIT 2026</p>
 
-          <div class="hero-divider"></div>
+          <div class="h-px bg-[#DCDFE3] my-[24px]"></div>
 
-          <h2 class="collection-heading">OUR SIGNATURE COLLECTION</h2>
-          <div class="swatches-row">
-            <span class="swatch swatch-orange"></span>
-            <span class="swatch swatch-peach"></span>
-            <span class="swatch swatch-cream"></span>
-            <span class="swatch-label">3 finishes</span>
+          <h2 class="text-[13px] font-bold tracking-[0.13em] uppercase text-[#252729] mb-[10px]">OUR SIGNATURE COLLECTION</h2>
+          <div class="flex items-center gap-[8px] mb-[16px]">
+            <button type="button" data-finish="Citrus glaze" aria-pressed="true" aria-label="Citrus glaze finish" class="w-[14px] h-[14px] rounded-full bg-[#F28B2D] border-2 border-white cursor-pointer aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[#F28B2D] aria-[pressed=true]:ring-offset-1"></button>
+            <button type="button" data-finish="Peach clay" aria-pressed="false" aria-label="Peach clay finish" class="w-[14px] h-[14px] rounded-full bg-[#E7BC9B] border-2 border-white cursor-pointer aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[#F28B2D] aria-[pressed=true]:ring-offset-1"></button>
+            <button type="button" data-finish="Chalk mineral" aria-pressed="false" aria-label="Chalk mineral finish" class="w-[14px] h-[14px] rounded-full bg-[#D7D9DD] border-2 border-white cursor-pointer aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[#F28B2D] aria-[pressed=true]:ring-offset-1"></button>
+            <span id="finish-label" class="text-[13px] text-[#5B5F66] ml-[4px]">Citrus glaze · 3 finishes</span>
           </div>
-          <p class="collection-copy">
+          <p class="text-[14.5px] leading-[1.68] text-[#5B5F66] mb-[26px] max-w-[440px]">
             Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still life.
           </p>
         </div>
 
         <div>
-          <a href="#shop" class="btn-orange">SHOP NOW</a>
+          <a href="shop.html" class="inline-flex items-center justify-center bg-[#F28B2D] text-white text-[12px] font-bold tracking-[0.12em] uppercase px-[30px] py-[14px] rounded-[3px] no-underline border-0 cursor-pointer transition-colors duration-200 hover:bg-[#D96B18]">SHOP NOW</a>
         </div>
       </div>
 
       <!-- Updated 3D-Styled Still-Life Illustration -->
-      <div class="hero-right approved-hero">
-        <img class="approved-art" src="image/hero-still-life.png" width="1448" height="1086" alt="Pastel ceramic vases with olive-green leaves, dried wheat, oranges and a peach pedestal." fetchpriority="high" decoding="async">
+      <div class="relative flex items-end justify-end overflow-hidden min-w-0 h-full">
+        <img class="block w-full h-full max-w-full object-contain object-right-bottom [filter:saturate(1.06)_contrast(1.02)] max-[920px]:h-auto" src="image/hero-still-life.png" width="1448" height="1086" alt="Pastel ceramic vases with olive-green leaves, dried wheat, oranges and a peach pedestal." fetchpriority="high" decoding="async">
       </div>
     </section>
 
     <!-- ================= 4. STATS & TESTIMONIAL BAR ================= -->
-    <section class="stats-bar">
-      <div class="stats-left">
-        <div class="stat-item">
-          <div class="stat-num">12k+</div>
-          <div class="stat-label">HAPPY HOMES</div>
+    <section class="grid grid-cols-[36%_64%] border-t border-b border-[#E4E6E9] max-[920px]:grid-cols-1">
+      <div class="flex items-center gap-[44px] px-[48px] py-[28px] bg-white max-[920px]:px-[24px]">
+        <div>
+          <div class="text-[28px] font-medium text-[#F28B2D] leading-none mb-[6px]" data-count-target="12" data-count-suffix="k+">12k+</div>
+          <div class="text-[10px] font-bold tracking-[0.13em] text-[#7C8087] uppercase">HAPPY HOMES</div>
         </div>
-        <div class="stat-item">
-          <div class="stat-num">340</div>
-          <div class="stat-label">HANDMADE PIECES</div>
+        <div>
+          <div class="text-[28px] font-medium text-[#F28B2D] leading-none mb-[6px]" data-count-target="340" data-count-suffix="">340</div>
+          <div class="text-[10px] font-bold tracking-[0.13em] text-[#7C8087] uppercase">HANDMADE PIECES</div>
         </div>
       </div>
 
-      <div class="testimonial-right">
-        <div class="quote-mark">“</div>
-        <div class="quote-content">
-          <p class="quote-text">“The peach vase changed the whole mood of our living room. It feels like golden hour all day long.”</p>
-          <p class="quote-author">— AMARA L., COLOMBO</p>
+      <div id="testimonial-box" class="bg-[#F28B2D] text-white px-[48px] py-[24px] flex items-center justify-between gap-[20px] max-[920px]:px-[24px]">
+        <div class="text-[36px] leading-none opacity-65 self-start">“</div>
+        <div class="text-right flex-1">
+          <p id="testimonial-quote" class="text-[13.5px] leading-[1.5] font-medium mb-[6px]">“The peach vase changed the whole mood of our living room. It feels like golden hour all day long.”</p>
+          <p id="testimonial-author" class="text-[10.5px] tracking-[0.14em] uppercase opacity-85">— AMARA L., COLOMBO</p>
         </div>
-        <div class="testimonial-controls">
-          <div class="ctrl-box ctrl-white">&lt;</div>
-          <div class="ctrl-box ctrl-outline">&gt;</div>
+        <div class="flex flex-col gap-[6px] ml-[12px]">
+          <button type="button" id="testimonial-prev" aria-label="Previous testimonial" class="w-[24px] h-[24px] rounded-[3px] flex items-center justify-center text-[11px] font-bold bg-white text-[#F28B2D] border-0 cursor-pointer hover:opacity-90">&lt;</button>
+          <button type="button" id="testimonial-next" aria-label="Next testimonial" class="w-[24px] h-[24px] rounded-[3px] flex items-center justify-center text-[11px] font-bold border border-white/55 bg-transparent text-white cursor-pointer hover:bg-white/15">&gt;</button>
         </div>
       </div>
     </section>
 
     <!-- ================= 5. THREE-COLUMN VISUAL GRID ================= -->
-    <section id="collections" class="three-col-grid approved-image-grid" aria-label="Citrus and small rituals collection">
-      <div class="grid-card-slices approved-grid-card approved-slices">
-        <img class="approved-art" src="image/citrus-slices.png" width="1427" height="1102" alt="Two orange slices, an orange wedge and a white sphere on a pale blue-grey background." loading="lazy" decoding="async">
-      </div>
-      <div class="grid-card-rituals approved-grid-card approved-rituals">
-        <img class="approved-art" src="image/small-rituals.png" width="1774" height="887" alt="Small Rituals: a cream cup, cream dish and peach handle, labelled Cup, Dish and Handle." loading="lazy" decoding="async">
-      </div>
-      <div class="grid-card-fresh approved-grid-card approved-candy">
-        <img class="approved-art" src="image/candy-orange.png" width="1254" height="1254" alt="Candy Orange: a softly shaded orange with a small green leaf on an orange background." loading="lazy" decoding="async">
-      </div>
+    <section id="collections" class="scroll-mt-[88px] grid grid-cols-[repeat(3,minmax(0,1fr))] items-stretch min-h-0 max-[920px]:grid-cols-1" aria-label="Citrus and small rituals collection">
+      <a href="shop.html?cat=botanicals" class="flex justify-center items-center p-0 min-w-0 aspect-[1.26] overflow-hidden bg-[#eaf0f7] max-[920px]:aspect-auto">
+        <img class="block w-full h-full max-w-full object-contain [filter:saturate(1.04)_contrast(1.02)] max-[920px]:h-auto max-[920px]:max-h-[420px]" src="image/citrus-slices.png" width="1427" height="1102" alt="Two orange slices, an orange wedge and a white sphere on a pale blue-grey background." loading="lazy" decoding="async">
+      </a>
+      <a href="shop.html?cat=tableware" class="flex justify-center items-center p-0 min-w-0 aspect-[1.26] overflow-hidden bg-[#f0f4fb] max-[920px]:aspect-auto">
+        <img class="block w-full h-full max-w-full object-contain [filter:saturate(1.04)_contrast(1.02)] max-[920px]:h-auto max-[920px]:max-h-[420px]" src="image/small-rituals.png" width="1774" height="887" alt="Small Rituals: a cream cup, cream dish and peach handle, labelled Cup, Dish and Handle." loading="lazy" decoding="async">
+      </a>
+      <a href="shop.html?cat=candles" class="flex justify-center items-center p-0 min-w-0 aspect-[1.26] overflow-hidden bg-[linear-gradient(180deg,#fc8f2e_0%,#fc8928_100%)] max-[920px]:aspect-auto">
+        <img class="block w-full h-full max-w-full object-contain [filter:saturate(1.04)_contrast(1.02)] max-[920px]:h-auto max-[920px]:max-h-[420px]" src="image/candy-orange.png" width="1254" height="1254" alt="Candy Orange: a softly shaded orange with a small green leaf on an orange background." loading="lazy" decoding="async">
+      </a>
     </section>
 
     <!-- ================= 6. CRAFTED SLOWLY & TRUST BADGES ================= -->
-    <section id="about" class="trust-section">
-      <div class="trust-copy">
-        <h2>CRAFTED SLOWLY, <span>DELIVERED</span> <span>WARMLY</span></h2>
-        <p>Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p>
-        <div class="trust-origin">Since 2019 · Kandy</div>
+    <section id="about" class="scroll-mt-[88px] grid grid-cols-[38%_62%] items-center px-[48px] py-[46px] bg-white border-b border-[#E4E6E9] gap-[28px] max-[920px]:grid-cols-1 max-[920px]:px-[24px]">
+      <div>
+        <h2 class="text-[20px] font-semibold tracking-[0.04em] leading-[1.3] uppercase text-[#252729] mb-[12px]">CRAFTED SLOWLY, <span class="text-[#F28B2D]">DELIVERED</span> <span class="text-[#F28B2D]">WARMLY</span></h2>
+        <p class="text-[13.5px] leading-[1.65] text-[#7C8087] mb-[14px] max-w-[360px]">Every order is wrapped in recycled paper and dried orange peel — a small, fragrant hello from our studio.</p>
+        <div class="italic text-[14px] text-[#7C8087]">Since 2019 · Kandy</div>
       </div>
 
-      <div class="trust-cards">
-        <div class="trust-box is-selected">
-          <div class="trust-box-top">FREE SHIPPING</div>
-          <div class="trust-box-val">$0</div>
-          <div class="trust-box-sub">orders over $80</div>
+      <div class="grid grid-cols-3 gap-[16px]">
+        <div class="border border-[#F28B2D] rounded-[4px] px-[16px] py-[22px] text-center bg-[#FFF8F2] shadow-[inset_0_0_0_1px_#F28B2D,0_5px_16px_rgba(240,135,51,0.12)]">
+          <div class="text-[10px] font-bold tracking-[0.14em] text-[#7C8087] uppercase mb-[10px]">FREE SHIPPING</div>
+          <div class="text-[28px] font-medium text-[#F28B2D] leading-[1.1] mb-[8px]">$0</div>
+          <div class="text-[11.5px] text-[#A1A5AC]">orders over $80</div>
         </div>
 
-        <div class="trust-box">
-          <div class="trust-box-top">HANDMADE</div>
-          <div class="trust-box-val">100%</div>
-          <div class="trust-box-sub">small-batch ceramics</div>
+        <div class="border border-[#E4E6E9] rounded-[4px] px-[16px] py-[22px] text-center bg-[#FAFAFB]">
+          <div class="text-[10px] font-bold tracking-[0.14em] text-[#7C8087] uppercase mb-[10px]">HANDMADE</div>
+          <div class="text-[28px] font-medium text-[#F28B2D] leading-[1.1] mb-[8px]">100%</div>
+          <div class="text-[11.5px] text-[#A1A5AC]">small-batch ceramics</div>
         </div>
 
-        <div class="trust-box">
-          <div class="trust-box-top">EASY RETURNS</div>
-          <div class="trust-box-val">30d</div>
-          <div class="trust-box-sub">no questions asked</div>
+        <div class="border border-[#E4E6E9] rounded-[4px] px-[16px] py-[22px] text-center bg-[#FAFAFB]">
+          <div class="text-[10px] font-bold tracking-[0.14em] text-[#7C8087] uppercase mb-[10px]">EASY RETURNS</div>
+          <div class="text-[28px] font-medium text-[#F28B2D] leading-[1.1] mb-[8px]">30d</div>
+          <div class="text-[11.5px] text-[#A1A5AC]">no questions asked</div>
         </div>
       </div>
     </section>
 
     <!-- ================= 7. PRODUCT SHOWCASE & STUDIO PICK ================= -->
-    <section id="shop" class="product-showcase approved-showcase" aria-label="Product showcase">
-      <div class="product-art-wrap">
-        <img class="approved-art" src="image/product-showcase.png" width="2172" height="724" alt="Product showcase: a bowl of oranges, a single orange, white vessel with dried wheat and leaves, and an Amber Bud Vase product card with rating 4.8, colour swatches, Retails and Add to Bag." loading="lazy" decoding="async">
-        <span class="product-new-badge">NEW</span>
-      </div>
+    <section id="shop" class="scroll-mt-[88px] block p-0 w-full bg-[#ececef]" aria-label="Product showcase">
+      <a href="shop.html?product=amber-bud-vase" class="block relative w-full">
+        <img class="block w-full h-auto max-w-full [filter:saturate(1.04)_contrast(1.02)]" src="image/product-showcase.png" width="2172" height="724" alt="Product showcase: a bowl of oranges, a single orange, white vessel with dried wheat and leaves, and an Amber Bud Vase product card with rating 4.8, colour swatches, Retails and Add to Bag." loading="lazy" decoding="async">
+        <span class="absolute left-[9.1%] top-[6%] px-[10px] py-[5px] rounded-[5px] bg-[#e84732] text-white text-[clamp(8px,1.05vw,14px)] font-medium tracking-[0.14em] leading-[1.2] pointer-events-none">NEW</span>
+      </a>
     </section>
 
     <!-- ================= 8. EDITORIAL & SHOP THE LOOK ================= -->
-    <section id="journal" class="editorial-section">
+    <section id="journal" class="scroll-mt-[88px] grid grid-cols-[36%_34%_30%] border-b border-[#E4E6E9] max-[920px]:grid-cols-1">
       <!-- Left Solid Orange Block -->
-      <div class="editorial-orange">
+      <div class="bg-[#F28B2D] text-white px-[48px] py-[40px] flex flex-col justify-between max-[920px]:px-[24px]">
         <div>
-          <h3>DESIGNING FOR<br>STILLNESS</h3>
-          <p>
+          <h3 class="text-[22px] font-medium leading-[1.25] tracking-[0.04em] uppercase mb-[16px]">DESIGNING FOR<br>STILLNESS</h3>
+          <p class="text-[13px] leading-[1.65] opacity-92 mb-[24px]">
           Our journal follows a quiet afternoon in the studio: a little citrus, a favorite handmade cup, and the soft light that makes simple objects feel special.
           </p>
         </div>
-        <div class="editorial-btns">
-          <a href="#journal-article" class="btn-white">READ THE JOURNAL</a>
-          <a href="#journal-article" class="btn-ghost-orange">STYLING GUIDE</a>
+        <div class="flex flex-wrap gap-[10px]">
+          <a href="#journal-article" id="journal-read-more" class="inline-flex items-center justify-center bg-white text-[#F28B2D] text-[11px] font-bold tracking-[0.1em] uppercase px-[20px] py-[12px] rounded-[3px] no-underline transition-opacity duration-200 hover:opacity-92">READ THE JOURNAL</a>
+          <a href="#journal-article" id="journal-guide-btn" class="inline-flex items-center justify-center bg-white/[0.22] text-white text-[11px] font-bold tracking-[0.1em] uppercase px-[20px] py-[12px] rounded-[3px] no-underline transition-colors duration-200 hover:bg-white/[0.32]">STYLING GUIDE</a>
         </div>
       </div>
 
       <!-- Center Journal Article -->
-      <div id="journal-article" class="editorial-journal">
-        <div class="journal-meta">JOURNAL · 05 MIN</div>
-        <h3>FIVE WAYS TO STYLE <span>CITRUS TONES</span></h3>
-        <p>
+      <div id="journal-article" class="scroll-mt-[88px] bg-white px-[40px] py-[40px] flex flex-col justify-center max-[920px]:px-[24px]">
+        <div id="journal-meta" class="text-[10.5px] font-bold tracking-[0.14em] text-[#252729] uppercase mb-[10px]">JOURNAL · 05 MIN</div>
+        <h3 class="text-[20px] font-semibold leading-[1.3] tracking-[0.03em] uppercase text-[#252729] mb-[12px]">FIVE WAYS TO STYLE <span class="text-[#F28B2D]">CITRUS TONES</span></h3>
+        <p class="text-[13px] leading-[1.6] text-[#7C8087] mb-[18px]">
           Warm oranges pair beautifully with chalky whites and soft greys. As afternoon light falls across the studio, a handmade vase, dried stems and ripe citrus turn a quiet corner into a small moment of calm.
         </p>
-        <div class="inside-label">INSIDE</div>
-        <ul class="inside-list">
+        <div class="text-[10px] font-bold tracking-[0.14em] text-[#A1A5AC] uppercase mb-[8px]">INSIDE</div>
+        <ul class="list-none text-[13px] text-[#7C8087] leading-[1.75]">
           <li>— Choosing a focal piece</li>
           <li>— Layering texture with dried stems</li>
           <li>— Balancing warm and cool</li>
         </ul>
+        <ul id="journal-extra" class="hidden list-none text-[13px] text-[#7C8087] leading-[1.75]">
+          <li>— Pairing matte clay with glossy fruit</li>
+          <li>— Leaving quiet negative space on shelves</li>
+        </ul>
       </div>
 
       <!-- Right Shop The Look -->
-      <div class="editorial-shop-look approved-shop">
-        <img class="approved-art" src="image/shop-the-look.png" width="1536" height="1024" alt="Shop the Look: a cream bottle, two whole oranges and an upright orange slice in a white display card." loading="lazy" decoding="async">
-      </div>
+      <a href="shop.html?product=morning-set" class="bg-[#edf1f8] p-0 min-w-0 flex flex-col items-center justify-center">
+        <img class="block w-full h-full max-w-full object-contain [filter:saturate(1.04)_contrast(1.02)] max-[920px]:h-auto max-[920px]:max-w-[520px]" src="image/shop-the-look.png" width="1536" height="1024" alt="Shop the Look: a cream bottle, two whole oranges and an upright orange slice in a white display card." loading="lazy" decoding="async">
+      </a>
     </section>
 
     <!-- ================= 9. VISIT STUDIO & NEWSLETTER ================= -->
-    <section class="bottom-cta-section">
-      <div id="studio" class="visit-studio">
-        <h3>VISIT OUR <span>STUDIO</span></h3>
-        <div class="studio-hours">OPEN THU – SUN · 10AM – 6PM</div>
-        <p>
+    <section class="grid grid-cols-[46%_54%] px-[48px] py-[48px] bg-white items-center gap-[32px] max-[920px]:grid-cols-1 max-[920px]:px-[24px]">
+      <div id="studio" class="scroll-mt-[88px]">
+        <h3 class="text-[22px] font-semibold tracking-[0.04em] uppercase text-[#F28B2D] mb-[6px]">VISIT OUR <span class="text-[#F28B2D]">STUDIO</span></h3>
+        <div class="text-[10.5px] font-bold tracking-[0.14em] text-[#A1A5AC] uppercase mb-[14px]">OPEN THU – SUN · 10AM – 6PM</div>
+        <p class="text-[13.5px] leading-[1.65] text-[#7C8087] mb-[22px] max-w-[390px]">
           Come by for tea, browse seconds at studio prices, or book a private pottery session for two.
         </p>
-        <a href="#" class="btn-orange">BOOK A VISIT</a>
+        <a href="studio.html#booking" class="inline-flex items-center justify-center bg-[#F28B2D] text-white text-[11px] font-bold tracking-[0.12em] uppercase px-[28px] py-[13px] rounded-[3px] no-underline border-0 cursor-pointer transition-colors duration-200 hover:bg-[#D96B18]">BOOK A VISIT</a>
       </div>
 
-      <div id="contact" class="newsletter-card" style="position: relative; overflow: hidden;">
+      <div id="contact" class="scroll-mt-[88px] relative overflow-hidden bg-[#F4F5F7] border border-[#E4E6E9] rounded-[4px] px-[30px] py-[28px]">
         <!-- Botanical Vase Line-Art -->
-        <svg style="position: absolute; right: 14px; top: 12px; pointer-events: none; opacity: 0.65;" width="76" height="84" viewBox="0 0 76 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Botanical vase ornament">
-<title>Botanical vase ornament</title>
-<defs><radialGradient id="art11-orange" cx="30%" cy="25%" r="76%"><stop offset="0%" stop-color="#ffd18a"/><stop offset="25%" stop-color="#ffab43"/><stop offset="61%" stop-color="#f28a1a"/><stop offset="87%" stop-color="#db670d"/><stop offset="100%" stop-color="#b94b08"/></radialGradient><radialGradient id="art11-white" cx="30%" cy="24%" r="76%"><stop offset="0%" stop-color="#fffefa"/><stop offset="48%" stop-color="#f5f2eb"/><stop offset="79%" stop-color="#e4dfd5"/><stop offset="100%" stop-color="#bdb9b1"/></radialGradient><radialGradient id="art11-amber" cx="28%" cy="25%" r="76%"><stop offset="0%" stop-color="#ffe1bf"/><stop offset="44%" stop-color="#efb789"/><stop offset="77%" stop-color="#d89a65"/><stop offset="100%" stop-color="#b77748"/></radialGradient><linearGradient id="art11-peach" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#d39778"/><stop offset="23%" stop-color="#f9c9af"/><stop offset="54%" stop-color="#f5b89c"/><stop offset="100%" stop-color="#d99878"/></linearGradient><linearGradient id="art11-cream" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ded8cd"/><stop offset="28%" stop-color="#fffdf7"/><stop offset="62%" stop-color="#f3eee4"/><stop offset="100%" stop-color="#cfc7ba"/></linearGradient><linearGradient id="art11-leaf" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#a2aa72"/><stop offset="50%" stop-color="#718647"/><stop offset="100%" stop-color="#465c32"/></linearGradient><radialGradient id="art11-pulp" cx="42%" cy="34%" r="76%"><stop offset="0%" stop-color="#ffcb64"/><stop offset="60%" stop-color="#ffa02a"/><stop offset="100%" stop-color="#e67a15"/></radialGradient><linearGradient id="art11-rind" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffba53"/><stop offset="55%" stop-color="#f58a20"/><stop offset="100%" stop-color="#c95c0c"/></linearGradient><radialGradient id="art11-shadow" cx="50%" cy="50%" r="76%"><stop offset="0%" stop-color="#86735e"/><stop offset="100%" stop-color="#86735e"/></radialGradient><filter id="art11-blur" x="-60%" y="-150%" width="220%" height="400%"><feGaussianBlur stdDeviation="4"/></filter><pattern id="art11-pores" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".48" fill="#8f4209" opacity=".16"/><circle cx="3.2" cy="3.6" r=".5" fill="#fff0b2" opacity=".18"/></pattern></defs>
-<g fill="none" stroke="#d88b49" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M31 48 L45 48 L44 54 C51 58 53 68 49 78 L27 78 C23 68 25 58 32 54Z" fill="#f5e2cf" fill-opacity=".40"/><ellipse cx="38" cy="48" rx="7" ry="2"/><path d="M38 46 Q38 24 28 9 M38 45 Q43 24 54 14 M38 45 Q28 30 15 25 M38 45 Q49 34 61 31"/><path d="M31 20 Q17 18 18 8 Q28 8 31 20Z M43 28 Q44 14 57 10 Q57 23 43 28Z M26 35 Q13 35 10 24 Q21 21 26 35Z M48 37 Q54 26 66 28 Q62 38 48 37Z M37 22 Q30 9 37 3 Q44 13 37 22Z" fill="#f3bf8b" fill-opacity=".45"/></g>
-</svg>
+        <svg class="absolute right-[14px] top-[12px] pointer-events-none opacity-65" width="76" height="84" viewBox="0 0 76 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g fill="none" stroke="#d88b49" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M31 48 L45 48 L44 54 C51 58 53 68 49 78 L27 78 C23 68 25 58 32 54Z" fill="#f5e2cf" fill-opacity=".40"/><ellipse cx="38" cy="48" rx="7" ry="2"/><path d="M38 46 Q38 24 28 9 M38 45 Q43 24 54 14 M38 45 Q28 30 15 25 M38 45 Q49 34 61 31"/><path d="M31 20 Q17 18 18 8 Q28 8 31 20Z M43 28 Q44 14 57 10 Q57 23 43 28Z M26 35 Q13 35 10 24 Q21 21 26 35Z M48 37 Q54 26 66 28 Q62 38 48 37Z M37 22 Q30 9 37 3 Q44 13 37 22Z" fill="#f3bf8b" fill-opacity=".45"/></g>
+        </svg>
 
-        <div class="newsletter-eyebrow">THE CITRA LETTER</div>
-        <h4>SEASONAL NOTES, ONCE A MONTH</h4>
-        <p>New collections, studio stories and 10% off your first order.</p>
-        <form class="newsletter-form" action="#" method="post">
-          <input type="email" class="newsletter-input" placeholder="Your email" required />
-          <button type="submit" class="btn-orange">JOIN</button>
+        <div class="text-[10px] font-bold tracking-[0.15em] text-[#F28B2D] uppercase mb-[6px]">THE CITRA LETTER</div>
+        <h4 class="text-[20px] font-semibold tracking-[0.03em] uppercase text-[#252729] mb-[8px]">SEASONAL NOTES, ONCE A MONTH</h4>
+        <p class="text-[13px] text-[#7C8087] mb-[18px]">New collections, studio stories and 10% off your first order.</p>
+        <form id="newsletter-form" class="flex gap-[8px]" action="#" method="post" novalidate>
+          <input id="newsletter-email" type="email" aria-label="Email address for newsletter" class="flex-1 bg-white border border-[#E4E6E9] rounded-[3px] px-[14px] py-[11px] text-[13px] font-['Outfit',sans-serif] text-[#252729] outline-none placeholder:text-[#A1A5AC] focus:border-[#F28B2D]" placeholder="Your email" />
+          <button type="submit" class="inline-flex items-center justify-center bg-[#F28B2D] text-white text-[11px] font-bold tracking-[0.12em] uppercase px-[28px] py-[13px] rounded-[3px] no-underline border-0 cursor-pointer transition-colors duration-200 hover:bg-[#D96B18]">JOIN</button>
         </form>
-      </div>
-    </section>
-    <!-- Sign-in panel opened by the header link. -->
-    <section id="sign-in" class="sign-in-overlay" aria-label="Sign in">
-      <a class="sign-in-backdrop" href="#home" aria-label="Close sign-in form"></a>
-      <div class="sign-in-card" role="dialog" aria-modal="true" aria-labelledby="sign-in-title">
-        <a class="sign-in-close" href="#home" aria-label="Close">&times;</a>
-        <p class="sign-in-eyebrow">WELCOME BACK</p>
-        <h2 id="sign-in-title">SIGN IN</h2>
-        <p class="sign-in-note">Enter your details to continue.</p>
-        <form class="sign-in-form" action="#sign-in" method="post" onsubmit="event.preventDefault(); document.getElementById('sign-in-status').textContent = 'Sign-in is not connected yet.';">
-          <label for="sign-in-email">Email</label>
-          <input id="sign-in-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <label for="sign-in-password">Password</label>
-          <input id="sign-in-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
-          <button class="btn-orange" type="submit">SIGN IN</button>
-        </form>
-        <p id="sign-in-status" class="sign-in-note" aria-live="polite">Account sign-in needs a connected login service.</p>
+        <p id="newsletter-message" class="min-h-[18px] mt-[8px] text-[12px] text-[#7C8087]" role="status" aria-live="polite"></p>
       </div>
     </section>
 
     <!-- ================= 10. FOOTER ================= -->
-    <footer class="footer">
-      <div>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</div>
-      <ul class="footer-links">
-        <li><a href="#">INSTAGRAM</a></li>
-        <li><a href="#">PINTEREST</a></li>
-        <li><a href="#">PRIVACY</a></li>
+    <footer class="px-[48px] py-[22px] border-t border-[#E4E6E9] bg-white flex items-center justify-between text-[10.5px] font-semibold tracking-[0.14em] text-[#A1A5AC] uppercase max-[920px]:px-[24px] max-[920px]:flex-col max-[920px]:gap-[12px] max-[920px]:text-center">
+      <div>© <span id="footer-year">2026</span> CITRA &amp; CO. — HANDMADE WITH WARMTH</div>
+      <ul class="flex items-center gap-[24px] list-none">
+        <li><a href="shop.html" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">SHOP</a></li>
+        <li><a href="studio.html" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">STUDIO</a></li>
+        <li><a href="#" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">INSTAGRAM</a></li>
+        <li><a href="#" class="no-underline text-[#A1A5AC] transition-colors duration-200 hover:text-[#F28B2D]">PRIVACY</a></li>
+        <li><button type="button" data-scroll-top class="inline-flex items-center gap-[4px] px-[10px] py-[5px] rounded-[3px] border border-[#E4E6E9] bg-white text-[#7C8087] text-[10px] font-bold tracking-[0.12em] uppercase cursor-pointer transition-colors duration-200 hover:border-[#F28B2D] hover:text-[#F28B2D]">TOP ↑</button></li>
       </ul>
     </footer>
 
   </div>
+  <script src="js/shared.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
-

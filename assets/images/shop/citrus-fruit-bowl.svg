@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Citrus fruit bowl with oranges">
+  <defs>
+    <radialGradient id="orange-sph" cx="32%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#ffd184"/>
+      <stop offset="35%" stop-color="#ff9f33"/>
+      <stop offset="80%" stop-color="#e56e0c"/>
+      <stop offset="100%" stop-color="#b84a06"/>
+    </radialGradient>
+    <linearGradient id="bowl-clay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dcd5c9"/>
+      <stop offset="35%" stop-color="#fffdf8"/>
+      <stop offset="72%" stop-color="#efebe2"/>
+      <stop offset="100%" stop-color="#c9c1b4"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="286" rx="156" ry="20" fill="url(#shadow)"/>
+  <circle cx="236" cy="144" r="44" fill="url(#orange-sph)"/>
+  <circle cx="304" cy="126" r="46" fill="url(#orange-sph)"/>
+  <circle cx="368" cy="146" r="42" fill="url(#orange-sph)"/>
+  <circle cx="270" cy="166" r="42" fill="url(#orange-sph)"/>
+  <circle cx="334" cy="166" r="42" fill="url(#orange-sph)"/>
+  <ellipse cx="304" cy="79" rx="10" ry="6" fill="#6d8c3e" transform="rotate(-18 304 79)"/>
+  <path d="M168 164 Q300 184 432 164 C424 244 374 282 300 282 C226 282 176 244 168 164 Z" fill="url(#bowl-clay)"/>
+  <ellipse cx="300" cy="164" rx="132" ry="18" fill="none" stroke="#e4dfd4" stroke-width="4"/>
+  <rect x="252" y="272" width="96" height="10" rx="5" fill="#d3ccc0"/>
+</svg>

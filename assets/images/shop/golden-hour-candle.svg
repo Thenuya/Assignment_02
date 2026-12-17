@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Golden hour candle in peach vessel">
+  <defs>
+    <linearGradient id="candle-ves" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d29576"/>
+      <stop offset="30%" stop-color="#f9ccb4"/>
+      <stop offset="62%" stop-color="#f2b596"/>
+      <stop offset="100%" stop-color="#c98868"/>
+    </linearGradient>
+    <radialGradient id="flame-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd966" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff9933" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="288" rx="108" ry="17" fill="url(#shadow)"/>
+  <circle cx="300" cy="96" r="64" fill="url(#flame-glow)"/>
+  <rect x="234" y="140" width="132" height="144" rx="14" fill="url(#candle-ves)"/>
+  <ellipse cx="300" cy="142" rx="66" ry="14" fill="#f9d4be"/>
+  <ellipse cx="300" cy="143" rx="56" ry="10" fill="#fff3df"/>
+  <line x1="300" y1="142" x2="300" y2="124" stroke="#4a392c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 72 C314 94 316 114 300 124 C284 114 286 94 300 72 Z" fill="#ff9f2e"/>
+  <path d="M300 88 C307 100 308 112 300 120 C292 112 293 100 300 88 Z" fill="#ffe688"/>
+  <rect x="252" y="160" width="16" height="106" rx="8" fill="#fff4ec" opacity="0.25"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Morning set with vase, oranges and orange slice">
+  <defs>
+    <linearGradient id="set-bottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dbd4c8"/>
+      <stop offset="35%" stop-color="#fffdf8"/>
+      <stop offset="72%" stop-color="#efebe1"/>
+      <stop offset="100%" stop-color="#c9c0b2"/>
+    </linearGradient>
+    <radialGradient id="set-orange" cx="32%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#ffd184"/>
+      <stop offset="35%" stop-color="#ff9f33"/>
+      <stop offset="80%" stop-color="#e56e0c"/>
+      <stop offset="100%" stop-color="#b84a06"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="286" rx="190" ry="20" fill="url(#shadow)"/>
+  <g stroke="#6b8045" stroke-width="3.5" stroke-linecap="round">
+    <line x1="186" y1="120" x2="186" y2="54"/>
+  </g>
+  <rect x="148" y="138" width="76" height="142" rx="14" fill="url(#set-bottle)"/>
+  <rect x="172" y="114" width="28" height="30" rx="6" fill="url(#set-bottle)"/>
+  <ellipse cx="186" cy="114" rx="14" ry="4" fill="#d3cbbd"/>
+  <circle cx="294" cy="240" r="42" fill="url(#set-orange)"/>
+  <ellipse cx="294" cy="197" rx="8" ry="5" fill="#6b883d" transform="rotate(-15 294 197)"/>
+  <g transform="translate(412 222)">
+    <circle r="60" fill="#d9670c"/>
+    <circle r="54" fill="#ffe8c7"/>
+    <circle r="48" fill="#ffa32b"/>
+    <g stroke="#ffe8c7" stroke-width="4">
+      <line x1="-46" y1="0" x2="46" y2="0"/><line x1="0" y1="-46" x2="0" y2="46"/>
+      <line x1="-32" y1="-32" x2="32" y2="32"/><line x1="32" y1="-32" x2="-32" y2="32"/>
+    </g>
+    <circle r="7" fill="#fff3dc"/>
+  </g>
+</svg>

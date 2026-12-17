@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Dried pampas bundle in peach vase">
+  <defs>
+    <linearGradient id="vase-p" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d29576"/>
+      <stop offset="32%" stop-color="#f8cab1"/>
+      <stop offset="64%" stop-color="#f1b495"/>
+      <stop offset="100%" stop-color="#cb8b6c"/>
+    </linearGradient>
+    <radialGradient id="plume" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7e7cb"/>
+      <stop offset="65%" stop-color="#e5c89b"/>
+      <stop offset="100%" stop-color="#cfa874"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="296" rx="98" ry="16" fill="url(#shadow)"/>
+  <g stroke="#b78b57" stroke-width="3.2" stroke-linecap="round">
+    <line x1="290" y1="184" x2="246" y2="54"/>
+    <line x1="300" y1="184" x2="302" y2="38"/>
+    <line x1="310" y1="184" x2="356" y2="62"/>
+  </g>
+  <g fill="url(#plume)">
+    <ellipse cx="246" cy="78" rx="22" ry="52" transform="rotate(-18 246 78)"/>
+    <ellipse cx="302" cy="64" rx="24" ry="56"/>
+    <ellipse cx="354" cy="84" rx="21" ry="50" transform="rotate(18 354 84)"/>
+  </g>
+  <path d="M254 176 L346 176 L354 274 C355 288 330 296 300 296 C270 296 245 288 246 274 Z" fill="url(#vase-p)"/>
+  <ellipse cx="300" cy="176" rx="46" ry="9" fill="#f7cab2"/>
+  <ellipse cx="300" cy="176" rx="36" ry="5.5" fill="#bd7d5e"/>
+</svg>

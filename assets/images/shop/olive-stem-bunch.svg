@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Olive stem bunch in white vessel">
+  <defs>
+    <radialGradient id="white-pot" cx="34%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="56%" stop-color="#f2eee6"/>
+      <stop offset="100%" stop-color="#cfc8bc"/>
+    </radialGradient>
+    <linearGradient id="olive-g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a2b47c"/>
+      <stop offset="100%" stop-color="#586d3f"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="296" rx="112" ry="17" fill="url(#shadow)"/>
+  <g stroke="#647846" stroke-width="3.6" stroke-linecap="round" fill="none">
+    <path d="M286 168 Q250 100 218 42"/>
+    <path d="M300 168 Q302 96 306 28"/>
+    <path d="M314 168 Q348 102 384 52"/>
+  </g>
+  <g fill="url(#olive-g)">
+    <ellipse cx="220" cy="48" rx="8" ry="21" transform="rotate(-30 220 48)"/>
+    <ellipse cx="250" cy="76" rx="8" ry="19" transform="rotate(26 250 76)"/>
+    <ellipse cx="232" cy="108" rx="8" ry="19" transform="rotate(-52 232 108)"/>
+    <ellipse cx="306" cy="36" rx="8" ry="21"/>
+    <ellipse cx="284" cy="72" rx="8" ry="19" transform="rotate(-36 284 72)"/>
+    <ellipse cx="326" cy="84" rx="8" ry="19" transform="rotate(34 326 84)"/>
+    <ellipse cx="382" cy="58" rx="8" ry="21" transform="rotate(34 382 58)"/>
+    <ellipse cx="352" cy="90" rx="8" ry="19" transform="rotate(-28 352 90)"/>
+    <ellipse cx="372" cy="116" rx="8" ry="18" transform="rotate(48 372 116)"/>
+  </g>
+  <ellipse cx="300" cy="224" rx="64" ry="70" fill="url(#white-pot)"/>
+  <rect x="272" y="152" width="56" height="14" rx="5" fill="#ebe6dc"/>
+  <ellipse cx="300" cy="153" rx="22" ry="5" fill="#bbb4a9"/>
+</svg>

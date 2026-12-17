@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Cream handmade ceramic morning cup">
+  <defs>
+    <linearGradient id="cup-body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dad3c7"/>
+      <stop offset="30%" stop-color="#fffdf8"/>
+      <stop offset="68%" stop-color="#f2ede3"/>
+      <stop offset="100%" stop-color="#c9c0b2"/>
+    </linearGradient>
+    <linearGradient id="cup-base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c59f83"/>
+      <stop offset="50%" stop-color="#dfc0a8"/>
+      <stop offset="100%" stop-color="#b58d71"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="306" cy="284" rx="108" ry="18" fill="url(#shadow)"/>
+  <path d="M372 142 C416 142 420 218 368 222" fill="none" stroke="#e4ddd2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M372 142 C412 142 416 218 368 222" fill="none" stroke="#fffdf7" stroke-width="10" stroke-linecap="round"/>
+  <path d="M220 104 L378 104 L366 240 C364 264 338 278 299 278 C260 278 234 264 232 240 Z" fill="url(#cup-body)"/>
+  <path d="M234 232 L364 232 L361 248 C358 268 334 278 299 278 C264 278 240 268 237 248 Z" fill="url(#cup-base)"/>
+  <ellipse cx="299" cy="104" rx="79" ry="15" fill="#f7f4ec"/>
+  <ellipse cx="299" cy="106" rx="68" ry="10" fill="#c9854a"/>
+  <ellipse cx="288" cy="108" rx="44" ry="6" fill="#df9b5c" opacity="0.5"/>
+</svg>

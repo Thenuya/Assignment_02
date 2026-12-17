@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Orange peel travel candle tin">
+  <defs>
+    <linearGradient id="tin-body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c96518"/>
+      <stop offset="32%" stop-color="#ffa84c"/>
+      <stop offset="68%" stop-color="#f28422"/>
+      <stop offset="100%" stop-color="#b9520c"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="272" rx="122" ry="18" fill="url(#shadow)"/>
+  <path d="M206 164 L394 164 L394 248 C394 264 352 274 300 274 C248 274 206 264 206 248 Z" fill="url(#tin-body)"/>
+  <ellipse cx="300" cy="164" rx="94" ry="20" fill="#ffb866"/>
+  <ellipse cx="300" cy="164" rx="84" ry="16" fill="#fff4e0"/>
+  <line x1="300" y1="164" x2="300" y2="148" stroke="#4a392c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 108 C312 126 314 140 300 148 C286 140 288 126 300 108 Z" fill="#ff9628"/>
+  <path d="M300 120 C306 130 307 139 300 145 C293 139 294 130 300 120 Z" fill="#ffe688"/>
+  <ellipse cx="300" cy="214" rx="56" ry="24" fill="#fff7ea" opacity="0.16"/>
+</svg>

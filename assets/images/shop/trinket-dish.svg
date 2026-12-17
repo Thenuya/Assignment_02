@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Small peach ceramic trinket dish">
+  <defs>
+    <radialGradient id="dish-in" cx="42%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#fde0ce"/>
+      <stop offset="65%" stop-color="#f3bea0"/>
+      <stop offset="100%" stop-color="#d89775"/>
+    </radialGradient>
+    <linearGradient id="dish-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ce8e6d"/>
+      <stop offset="40%" stop-color="#f8cbb3"/>
+      <stop offset="100%" stop-color="#c68362"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7d70" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b7d70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="242" rx="146" ry="24" fill="url(#shadow)"/>
+  <path d="M164 170 C168 228 222 246 300 246 C378 246 432 228 436 170 Z" fill="url(#dish-rim)"/>
+  <ellipse cx="300" cy="170" rx="136" ry="42" fill="#f9d4bf"/>
+  <ellipse cx="300" cy="173" rx="118" ry="33" fill="url(#dish-in)"/>
+  <circle cx="282" cy="172" r="14" fill="none" stroke="#e4a938" stroke-width="5"/>
+  <circle cx="316" cy="180" r="11" fill="none" stroke="#f0c45c" stroke-width="4.5"/>
+  <circle cx="280" cy="158" r="3" fill="#fff7da"/>
+</svg>
