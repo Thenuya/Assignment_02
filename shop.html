@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Shop | Citra &amp; Co.</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="site-wrapper shop-page">
+    <header class="header">
+      <a href="index.html#home" class="brand"><div class="brand-badge">C&amp;</div><div class="brand-name"><strong>CITRA</strong><span>&amp; CO.</span></div></a>
+      <nav aria-label="Main navigation"><ul class="nav-links">
+        <li><a href="index.html#home">HOME</a></li><li><a href="shop.html" aria-current="page">SHOP</a></li>
+        <li><a href="index.html#collections">COLLECTIONS</a></li><li><a href="index.html#journal">JOURNAL</a></li>
+        <li><a href="index.html#about">ABOUT</a></li><li><a href="studio.html">STUDIO</a></li><li><a href="index.html#contact">CONTACT</a></li>
+      </ul></nav>
+      <div class="header-actions"><a href="studio.html#booking" class="sign-in-link">BOOK A VISIT</a><a href="#" class="bag-btn"><span class="bag-dot"></span>BAG (0)</a></div>
+    </header>
+
+    <main>
+      <section class="shop-hero">
+        <div class="shop-hero-copy">
+          <p class="shop-kicker">CITRA &amp; CO. / SHOP</p>
+          <h1>THE SHOP<br><span>MADE BY HAND</span></h1>
+          <p>Vases, tableware, candles and botanicals. Every piece is made in small batches in our handmade studio.</p>
+          <a class="btn-orange shop-free-shipping" href="#product-grid">FREE SHIPPING OVER $80</a>
+        </div>
+        <div class="shop-hero-art"><img src="image/hero-still-life.png" alt="Handmade vases with citrus and dried stems"></div>
+      </section>
+
+      <section class="shop-controls" aria-label="Product filters">
+        <div class="shop-filter-buttons" role="group" aria-label="Filter products by category"><button class="is-active" type="button" data-category="all" aria-pressed="true">ALL 12</button><button type="button" data-category="vases" aria-pressed="false">VASES 3</button><button type="button" data-category="tableware" aria-pressed="false">TABLEWARE 3</button><button type="button" data-category="candles" aria-pressed="false">CANDLES 2</button><button type="button" data-category="botanicals" aria-pressed="false">BOTANICALS 3</button><button type="button" data-category="sets" aria-pressed="false">SETS 1</button></div>
+        <div class="shop-search-sort"><input type="search" placeholder="Search vases, candles..." aria-label="Search products"><select aria-label="Sort products"><option>Featured</option><option>Price: low to high</option><option>Price: high to low</option></select></div>
+      </section>
+      <div class="shop-results"><label class="shop-price-range">MAX PRICE <input type="range" min="0" max="100" value="100" aria-label="Maximum price"><strong>$100</strong></label><label><input type="checkbox"> WISHLIST ONLY (0)</label><span>12 OF 12 PIECES</span></div>
+
+      <section id="product-grid" class="shop-product-grid" aria-label="Shop products">
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/amber_bud_vase.png" alt="Amber bud vase"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>AMBER BUD VASE</h2><p class="product-description">Hand-glazed stoneware, 14cm. Perfect for a single stem or dried grass.</p><div class="product-card-bottom"><strong>$48</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/chalk_moon_vase.png" alt="Chalk moon vase with green leaves"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>CHALK MOON VASE</h2><p class="product-description">A round, chalky white vessel with a matte mineral glaze. Made for olive branches.</p><div class="product-card-bottom"><strong>$64</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/peach_column_vase.png" alt="Peach column vase"></div><div class="product-meta"><p class="product-category">VASES</p><span class="product-rating">★ 4.8</span></div><h2>PEACH COLUMN VASE</h2><p class="product-description">Tall and slender in soft peach clay. Lovely in pairs on a shelf.</p><div class="product-card-bottom"><strong>$42</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><span class="product-tag">NEW</span><img src="image/citrus-fruit-bowl.png" alt="Bowl of bright oranges"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.8</span></div><h2>CITRUS FRUIT BOWL</h2><p class="product-description">A wide, deep bowl thrown for piles of seasonal fruit on the kitchen table.</p><div class="product-card-bottom"><strong>$56</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/morning_cup.png" alt="Cream handmade ceramic cup"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.7</span></div><h2>MORNING CUP</h2><p class="product-description">Holds a generous morning tea or coffee. Glazed inside, raw clay outside.</p><div class="product-card-bottom"><strong>$18</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/trinket_dish.png" alt="Small peach ceramic dish"></div><div class="product-meta"><p class="product-category">TABLEWARE</p><span class="product-rating">★ 4.5</span></div><h2>TRINKET DISH</h2><p class="product-description">A small shallow dish for rings, keys or a slice of something sweet.</p><div class="product-card-bottom"><strong>$14</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/golden_hour_candle.png" alt="Peach ceramic candle vessel"></div><div class="product-meta"><p class="product-category">CANDLES</p><span class="product-rating">★ 4.8</span></div><h2>GOLDEN HOUR CANDLE</h2><p class="product-description">Soy pillar candle with neroli, bergamot and warm amber.</p><div class="product-card-bottom"><strong>$24</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/orange_peel_tin.png" alt="Orange peel candle tin"></div><div class="product-meta"><p class="product-category">CANDLES</p><span class="product-rating">★ 4.4</span></div><h2>ORANGE PEEL TIN</h2><p class="product-description">A travel tin candle that smells like peeling a fresh orange.</p><div class="product-card-bottom"><strong>$16</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/dried_pampas_bundle.png" alt="Dried wheat stems in a peach vase"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.8</span></div><h2>DRIED PAMPAS BUNDLE</h2><p class="product-description">Fluffy, naturally dried pampas stems that last for years.</p><div class="product-card-bottom"><strong>$22</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/olive_stem_bunch.png" alt="Olive green branches in a round vase"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.7</span></div><h2>OLIVE STEM BUNCH</h2><p class="product-description">Preserved olive branches with silvery green leaves.</p><div class="product-card-bottom"><strong>$28</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/dried_citrus_garland.png" alt="Bright orange citrus slices"></div><div class="product-meta"><p class="product-category">BOTANICALS</p><span class="product-rating">★ 4.9</span></div><h2>DRIED CITRUS GARLAND</h2><p class="product-description">Slow-dried orange slices strung on cotton twine. Smells like the holidays.</p><div class="product-card-bottom"><strong>$19</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+        <article class="shop-product-card"><div class="shop-product-art"><img src="image/morning_set.png" alt="Coordinated vase and citrus gift set"></div><div class="product-meta"><p class="product-category">SETS</p><span class="product-rating">★ 5.0</span></div><h2>MORNING SET</h2><p class="product-description">Two morning cups, a trinket dish and a candle — the full slow-morning ritual.</p><div class="product-card-bottom"><strong>$96</strong><a href="#">VIEW</a><a class="add-product" href="#">ADD</a></div></article>
+      </section>
+
+      <section class="shop-promo"><div><p>MADE FOR SLOWER DAYS</p><h2>LITTLE FLAWS, LOWER PRICES</h2><p>Pieces with tiny imperfections get a second life — and a special price. Every one is still made with care.</p><a href="#product-grid" class="btn-white">SHOP SECONDS</a></div><img src="image/candy-orange.png" alt="A bright orange from the Citra collection"></section>
+    </main>
+    <footer class="footer"><div>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</div><ul class="footer-links"><li><a href="#">INSTAGRAM</a></li><li><a href="#">PINTEREST</a></li><li><a href="#">PRIVACY</a></li></ul></footer>
+  </div>
+</body>
+  <script src="js/shop.js"></script>
+</html>
+
+
