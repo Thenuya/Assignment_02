@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visit the Citra & Co. studio in Kandy or reserve a pottery and styling session.">
+  <title>Visit the Studio | Citra &amp; Co.</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="site-wrapper studio-page">
+    <header class="header">
+      <a href="index.html#home" class="brand"><div class="brand-badge">C&amp;</div><div class="brand-name"><strong>CITRA</strong><span>&amp; CO.</span></div></a>
+      <nav aria-label="Main navigation"><ul class="nav-links">
+        <li><a href="index.html#home">HOME</a></li><li><a href="shop.html">SHOP</a></li>
+        <li><a href="index.html#collections">COLLECTIONS</a></li><li><a href="index.html#journal">JOURNAL</a></li>
+        <li><a href="index.html#about">ABOUT</a></li><li><a href="studio.html" aria-current="page">STUDIO</a></li>
+      </ul></nav>
+      <div class="header-actions"><a class="sign-in-link" href="#booking">BOOK A VISIT</a><a href="shop.html" class="bag-btn"><span class="bag-dot"></span>BAG (0)</a></div>
+    </header>
+    <main>
+      <section class="studio-hero">
+        <div class="studio-hero-copy">
+          <p class="studio-breadcrumb"><a href="index.html">HOME</a> / <span>STUDIO</span></p>
+          <h1>VISIT OUR STUDIO<br><span>IN THE HILLS OF KANDY</span></h1>
+          <p>Come by for tea, browse seconds at studio prices, or book a private pottery session for two. We keep the kettle warm.</p>
+          <div class="studio-hero-actions"><a class="btn-orange" href="#booking">BOOK A VISIT</a><a class="btn-outline-orange" href="#studio-faq">QUESTIONS</a></div>
+        </div>
+        <aside class="studio-hours-card" aria-label="Studio opening hours">
+          <div class="studio-hours-heading"><h2>OPENING HOURS</h2><span class="studio-closed"><i></i>CLOSED</span></div>
+          <p class="studio-hours-note">Opens Thursday at 10am</p>
+          <dl class="studio-hours-list">
+            <div><dt>Monday</dt><dd>Closed</dd></div><div class="studio-today-row"><dt>Tuesday <span class="studio-today-badge">TODAY</span></dt><dd class="studio-today-closed">Closed</dd></div><div><dt>Wednesday</dt><dd>Closed</dd></div>
+            <div><dt>Thursday</dt><dd>10am – 6pm</dd></div><div><dt>Friday</dt><dd>10am – 6pm</dd></div><div><dt>Saturday</dt><dd>10am – 6pm</dd></div><div><dt>Sunday</dt><dd>10am – 6pm</dd></div>
+          </dl>
+          <p class="studio-address">12 Peradeniya Road, Kandy · <a href="tel:+94812245678">+94 81 224 5678</a></p>
+        </aside>
+      </section>
+      <section class="studio-experiences" aria-labelledby="experience-title">
+        <div class="studio-section-heading"><h2 id="experience-title">WAYS TO <span>SPEND THE AFTERNOON</span></h2><p>CLICK ONE TO START BOOKING</p></div>
+        <div class="experience-grid">
+          <button class="experience-card" type="button" data-experience="Studio Visit" data-price="0"><span class="experience-label">DROP IN</span><strong>STUDIO VISIT</strong><span class="experience-description">Tea, a tour of the kiln room and first pick of seconds.</span><b>FREE · 45 MIN</b></button>
+          <button class="experience-card" type="button" data-experience="Pottery for Two" data-price="90"><span class="experience-label">MOST LOVED</span><strong>POTTERY FOR TWO</strong><span class="experience-description">Throw your own cups on the wheel. We glaze and post them to you.</span><b>$90 FOR TWO · 2 HRS</b></button>
+          <button class="experience-card" type="button" data-experience="Styling Session" data-price="35"><span class="experience-label">ONE TO ONE</span><strong>STYLING SESSION</strong><span class="experience-description">Bring photos of your room and we’ll build a still life together.</span><b>$35 · 1 HR</b></button>
+        </div>
+      </section>
+      <section class="studio-booking-layout" id="booking">
+        <form class="studio-booking-form" id="studio-booking-form">
+          <p class="studio-form-kicker">BOOKING</p><h2>RESERVE YOUR VISIT</h2><p class="studio-form-intro">We’re open Thursday to Sunday. Fields marked * are required.</p>
+          <label class="studio-field studio-field-full">FULL NAME *<input name="name" autocomplete="name" required></label>
+          <div class="studio-field-row"><label class="studio-field">EMAIL *<input type="email" name="email" autocomplete="email" required></label><label class="studio-field">PHONE<input type="tel" name="phone" autocomplete="tel"></label></div>
+          <div class="studio-field-row"><label class="studio-field">EXPERIENCE *<select name="experience" id="studio-experience" required><option value="" selected>Choose one...</option><option value="Studio Visit" data-price="0">Studio Visit · Free</option><option value="Pottery for Two" data-price="90">Pottery for Two · $90</option><option value="Styling Session" data-price="35">Styling Session · $35</option></select></label><label class="studio-field">GUESTS *<input name="guests" type="number" min="1" max="8" value="2" required></label></div>
+          <div class="studio-field-row"><label class="studio-field">DATE *<input type="date" name="date" id="studio-date" required></label><label class="studio-field">TIME *<select name="time" required><option value="">Choose a time...</option><option>10:00 am</option><option>11:30 am</option><option>1:30 pm</option><option>3:00 pm</option><option>4:30 pm</option></select></label></div>
+          <label class="studio-field studio-field-full">ANYTHING WE SHOULD KNOW? <textarea name="notes" maxlength="300" rows="4"></textarea></label>
+          <div class="studio-submit-row"><p>Total: <strong id="studio-total">$0</strong></p><button class="btn-orange" type="submit">CONFIRM BOOKING</button></div>
+          <p class="studio-form-message" id="studio-form-message" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="studio-bookings"><div class="studio-bookings-heading"><h2>YOUR BOOKINGS</h2><span class="studio-booking-count" id="studio-booking-count" aria-label="0 bookings">0</span></div><div class="studio-bookings-list" id="studio-bookings-list"><p class="studio-empty-bookings">No bookings yet.<br>Pick an experience to get started.</p></div><svg class="studio-botanical" viewBox="0 0 64 128" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M32 120V48M32 88C19 82 12 73 9 61C20 64 28 72 32 82M32 75C45 69 52 59 55 47C44 51 36 59 32 69M32 56C24 47 23 35 31 22C39 35 40 47 32 56ZM32 34V14M32 14C27 20 26 27 32 34C38 27 37 20 32 14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></aside>
+      </section>
+      <section class="studio-faq" id="studio-faq">
+        <div class="studio-faq-intro"><h2>GOOD TO <span>KNOW</span></h2><p>Still wondering about something? Send us a note through the booking form and we’ll reply within a day.</p><a href="#booking">OPEN ALL</a></div>
+        <div class="studio-faq-list">
+          <details open><summary>DO I NEED TO BOOK A STUDIO VISIT?</summary><p>Walk-ins are always welcome, but booking means we’ll have tea ready and a seconds shelf set aside for you.</p></details>
+          <details><summary>WHAT HAPPENS TO THE CUPS I MAKE?</summary><p>We glaze and fire your pieces in our kiln, then carefully post them to you when they’re ready. This usually takes three to four weeks.</p></details>
+          <details><summary>CAN I BRING CHILDREN?</summary><p>Yes. Children are welcome with an adult. Please mention their ages in the notes so we can prepare a comfortable spot.</p></details>
+          <details><summary>HOW DO I CANCEL OR CHANGE A BOOKING?</summary><p>Reply to your confirmation message or call us at least 24 hours before your visit and we’ll help rearrange it.</p></details>
+          <details><summary>DO YOU SHIP INTERNATIONALLY?</summary><p>Yes, we can arrange international shipping for finished ceramics. Shipping costs are quoted separately.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div>© 2026 CITRA &amp; CO. — HANDMADE WITH WARMTH</div><ul class="footer-links"><li><a href="index.html">HOME</a></li><li><a href="shop.html">SHOP</a></li><li><a href="#">INSTAGRAM</a></li><li><a href="#">PRIVACY</a></li></ul></footer>
+  </div>
+  <script src="js/studio.js"></script>
+</body>
+</html>
